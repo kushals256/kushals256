@@ -6,4 +6,6 @@
 
 ### say hi on <a href="https://x.com/kushaliciously"><img src="assets/x-v2.png" height="52" align="center"></a> [@kushaliciously](https://x.com/kushaliciously)
 
+### touching grass = [vsco.co/kushalicious](https://vsco.co/kushalicious/gallery)
+
 have a nice day!

@@ -6,4 +6,4 @@
 
 ### say hi on <a href="https://x.com/kushaliciously"><img src="https://raw.githubusercontent.com/kushals256/kushals256/main/assets/x.webp" height="52" align="center"></a> [@kushaliciously](https://x.com/kushaliciously), or see what i shoot on [vsco](https://vsco.co/kushalicious/gallery).
 
-<img src="https://raw.githubusercontent.com/kushals256/kushals256/main/assets/blr.webp" alt="pixel art of the Bengaluru skyline" width="100%">
+<img src="https://raw.githubusercontent.com/kushals256/kushals256/main/assets/blr-rounded.webp" alt="pixel art of the Bengaluru skyline" width="100%">

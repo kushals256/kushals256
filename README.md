@@ -1,4 +1,4 @@
-### hello, i'm kushal <img src="assets/me-v2.png" height="52" align="center"> i obsess over great engineering and design.
+### hello, i'm kushal <img src="assets/me-v3.png" height="52" align="center"> i obsess over great engineering and design.
 
 ### when i'm not mulling over code, i brew <img src="assets/coffee-v2.png" height="52" align="center"> click some <img src="assets/camera-v2.png" height="52" align="center"> and go for a run <img src="assets/run-v2.png" height="52" align="center">
 

@@ -5,5 +5,3 @@
 ### right now i'm building <a href="https://morrowcache.vercel.app"><img src="assets/morrowcache-v2.png" height="52" align="center"></a> [morrowcache](https://morrowcache.vercel.app), so ai apps stop paying for the same answer twice.
 
 ### say hi on <a href="https://x.com/kushaliciously"><img src="assets/x-v2.png" height="52" align="center"></a> [@kushaliciously](https://x.com/kushaliciously), or see what i shoot on [vsco](https://vsco.co/kushalicious/gallery).
-
-have a nice day!

@@ -4,7 +4,7 @@
 
 ### right now i'm building <a href="https://github.com/kushals256/jevcache"><img src="assets/morrowcache.svg" height="52" align="center"></a> [morrowcache](https://github.com/kushals256/jevcache), so ai apps stop paying for the same answer twice.
 
-```console
+```text
 $ who is kushal?
   MISS   2,817 ms   asking the model...
   → building morrowcache.
